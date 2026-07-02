@@ -1,0 +1,12 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../*/.blade.php';
+@source '../*/.js';
+
+@theme {
+    /* Mengarahkan font utama Tailwind ke Poppins agar sinkron dengan template */
+    --font-sans: 'Poppins', 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+}
+ 
